@@ -2,6 +2,8 @@
 
 A C++ console application that allows users to create and visualize a binary tree, then explore the relationships between its nodes.
 
+The program in this repository was written entirely from scratch without AI assistance in their implementation or algorithms.
+
 This project was developed as part of university programming coursework and focuses on array-based binary tree representation, tree traversal, and node relationships.
 
 ## Features
